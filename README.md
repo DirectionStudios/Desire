@@ -17,7 +17,7 @@ It uses your apps, remembers what you forget, and builds what it doesn't have ye
 <a href="https://github.com/DirectionStudios/Desire/releases"><img alt="Downloads" src="https://img.shields.io/github/downloads/DirectionStudios/Desire/total?style=for-the-badge&labelColor=141415&color=C9A84C&logo=github&logoColor=C9A84C&label=downloads"></a>
 <a href="https://github.com/DirectionStudios/Desire"><img alt="Stars" src="https://img.shields.io/github/stars/DirectionStudios/Desire?style=for-the-badge&labelColor=141415&color=988aba&logo=github&logoColor=c9bff0"></a>
 
-<a href="https://cdn.jsdelivr.net/gh/DirectionStudios/Desire@9f1f4664daf026df7ce1d5ee0d8f21aa8e6e1b35/media/film.mp4"><img src="img/film-clip.webp" alt="Silent clip from the Desire film; click for the full film with sound" width="100%"></a>
+<a href="https://cdn.jsdelivr.net/gh/DirectionStudios/Desire@9f1f4664daf026df7ce1d5ee0d8f21aa8e6e1b35/media/film.mp4"><picture><source type="image/avif" srcset="img/film-clip.avif"><img src="img/film-clip.webp" alt="Silent clip from the Desire film; click for the full film with sound" width="100%"></picture></a>
 
 <a href="https://cdn.jsdelivr.net/gh/DirectionStudios/Desire@9f1f4664daf026df7ce1d5ee0d8f21aa8e6e1b35/media/film.mp4"><b>▶ Watch the full film with sound</b></a> (1 minute 49 seconds)
 
